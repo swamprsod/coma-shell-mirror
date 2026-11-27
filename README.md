@@ -1,6 +1,6 @@
-# coma
-
 ![coma](n.png)
+
+# coma
 
 coma write-only interactive shell preprocessor
 
